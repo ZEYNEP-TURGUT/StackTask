@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot - TaskManagerApplication",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/backend",
+      "mainClass": "com.taskmanager.TaskManagerApplication",
+      "projectName": "task-manager-backend",
+      "args": "",
+      "vmArgs": "-Dspring.profiles.active=dev"
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Frontend - Dev Server",
+      "cwd": "${workspaceFolder}/frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "🚀 Start Full Stack (Backend + Frontend + Browser)",
+      "configurations": [
+        "Spring Boot - TaskManagerApplication",
+        "Frontend - Dev Server"
+      ],
+      "stopAll": true
+    }
+  ]
+}
